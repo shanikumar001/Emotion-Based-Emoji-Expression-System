@@ -1,0 +1,50 @@
+.bg-light{
+    background: linear-gradient(#6e4c0d, #805b10, #a47e1b, #c9a227, #fad643, #ffe169);
+    /* background: linear-gradient(#2a2a2a, #575757, #969696, #bababa, #e3e3e3, #ffffff);
+    background: linear-gradient(#000000, #272727, #424242, #4e4e4e, #5e5e5e, #888888); */
+}
+.bg-dark{
+  background: linear-gradient(#000000, #272727, #424242, #4e4e4e, #5e5e5e, #888888);
+}
+
+.bg-dark-emoji{
+    
+    background: linear-gradient(#ffffff, #d8d8d8, #c1c1c1, #a1a1a1, #686868, #343434);
+    background: linear-gradient(#616161, #535353, #424242, #353535, #262626, #262626);
+}
+.bg-emoji{
+  background: linear-gradient(#fae283, #f0d56a, #e1ba3b, #d6a62b, #b78522, #7f6412);
+}
+.shadow-bg{
+    background: linear-gradient(#464646, #343434, #232323, #000000);
+    filter: blur(32px);
+}
+
+.bounced {
+  animation: bounced 10s ease-in-out infinite;
+}
+
+@keyframes bounced {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-80px);
+  }
+}
+
+.scaled {
+  animation: scaled 10s ease-in-out infinite;
+}
+
+@keyframes scaled {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.6);
+    opacity: 0.6;
+  }
+}
+
